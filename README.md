@@ -3,8 +3,8 @@
 **[Chatarooni](https://chatarooni.com)** is a free random chat app - the better Omegle alternative. Get matched with a stranger in seconds, chat anonymously, play minigames, and watch YouTube together. No sign-up, no camera required, free forever.
 
 <p>
-  <a href="https://apps.apple.com/app/id6786943283"><img src="apps/web/public/badges/app-store.svg" alt="Download Chatarooni on the App Store" height="40"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.chatarooni.app"><img src="apps/web/public/badges/google-play.svg" alt="Get Chatarooni on Google Play" height="40"></a>
+  <a href="https://apps.apple.com/app/id6786943283"><img src="https://chatarooni.com/badges/app-store.svg" alt="Download Chatarooni on the App Store" height="40"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.chatarooni.app"><img src="https://chatarooni.com/badges/google-play.svg" alt="Get Chatarooni on Google Play" height="40"></a>
 </p>
 
 **Start chatting: [chatarooni.com](https://chatarooni.com)**
